@@ -1,4 +1,39 @@
-#This code represents an introductory, practical project in the fields of Artificial Intelligence and Computer Vision. It takes an image as input, detects human faces within it, draws a green box around each face, and saves the resulting image as output.
+Hello, I’m Reza Farahani 😍
+
+
+About Me 💕
+
+I am an Artificial Intelligence student.
+
+Education 🧑‍🎓
+
+M.Sc. in Artificial Intelligence (In progress)
+B.Sc. in Software Engineering
+
+Skills 🖥️
+
+Programming: Python
+
+Research Interests
+
+🤖 Artificial Intelligence
+
+
+My Projects ⚙️
+Face Recognition
+
+
+Contact ☎️
+
+GitHub: Rezafarahani694000
+❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️
+
+Information regarding the Face Recognition project featured on this page
+
+
+
+
+🤖#This code represents an introductory, practical project in the fields of Artificial Intelligence and Computer Vision. It takes an image as input, detects human faces within it, draws a green box around each face, and saves the resulting image as output.
 
 Let’s break it down from scratch, in simple terms:
 1. What is this program, and in what language is it written?
